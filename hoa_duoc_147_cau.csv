@@ -1,148 +1,148 @@
-﻿Question,A,B,C,D,Answer
-Ung thư (cancer) (UT) là:,"là một nhóm các bệnh liên quan đến phân chia tế bào một cách vô tổ chức,",không chịu sự kiểm soát của cơ chế điều khiển bình thường của cơ thể,"Các tế bào UT tạo thành khối u tiếp tục phát triển, tốc độ phân bào gia tăng xâm lấn vào các tổ chức lân cận, di căn đến các hạch bạch huyết hoặc các tạng khác của cơ thể.",Tất cả đều đúng,D
-Ung thư (cancer) (UT) là: ngoại trừ,"là một nhóm các bệnh liên quan đến phân chia tế bào một cách vô tổ chức,",không chịu sự kiểm soát của cơ chế điều khiển bình thường của cơ thể,"Các tế bào UT tạo thành khối u tiếp tục phát triển, tốc độ phân bào gia tăng xâm lấn vào các tổ chức lân cận, di căn đến các hạch bạch huyết hoặc các tạng khác của cơ thể.",Tất cả đều sai,D
-Ung thư (cancer) (UT) là: ngoại trừ,"là một nhóm các bệnh liên quan đến phân chia tế bào một cách vô tổ chức,",không chịu sự kiểm soát của cơ chế điều khiển bình thường của cơ thể,"Các tế bào UT tạo thành khối u tiếp tục phát triển, tốc độ phân bào gia tăng xâm lấn vào các tổ chức lân cận, di căn đến các hạch bạch huyết hoặc các tạng khác của cơ thể.","Là thuốc có tác dụng gây sự hưng phấn, hồi phục lại các chức năng đã suy giảm do hệ TKTW bị ức chế",D
-Ung thư (cancer) (UT) là: ngoại trừ,"là một nhóm các bệnh liên quan đến phân chia tế bào một cách vô tổ chức,",không chịu sự kiểm soát của cơ chế điều khiển bình thường của cơ thể,"Các tế bào UT tạo thành khối u tiếp tục phát triển, tốc độ phân bào gia tăng xâm lấn vào các tổ chức lân cận, di căn đến các hạch bạch huyết hoặc các tạng khác của cơ thể.",Là một vết loét trên niêm mạc dạ dày hay tá tràng của đường tiêu hóa,D
-Ung thư (cancer) (UT) là: ngoại trừ,"là một nhóm các bệnh liên quan đến phân chia tế bào một cách vô tổ chức,",không chịu sự kiểm soát của cơ chế điều khiển bình thường của cơ thể,"Các tế bào UT tạo thành khối u tiếp tục phát triển, tốc độ phân bào gia tăng xâm lấn vào các tổ chức lân cận, di căn đến các hạch bạch huyết hoặc các tạng khác của cơ thể.","Là “sự phóng lực thình thoảng, bất thình lình, quá mức, nhanh chóng của tế bào chất xám”",D
-Khối u lành tính,"U có vỏ bọc xung quanh, có ranh giới rõ","Thường chỉ phát triển chậm tại chỗ, không di căn, không xâm lấn sang các mô khác.",Tất cả đều sai,Tất cả đều đúng,
-Khối u ác tính,"U thường không có ranh giới rõ ràng và phát triển rất nhanh, di căn xa và xâm lấn vào các cơ quan khác",Khối u ác tính đe dọa trực tiếp đến tính mạng của con người.,Tất cả đều sai,Tất cả đều đúng,
-Tác nhân gây ung thư,"Vật lý: tia X, tia cực tím, tia phóng xạ","Hoá học: thuốc lá, amian, hydrocarbon vòng,…","Sinh học: virus, vi khuẩn,…",Tất cả đều đúng,D
-Tác nhân gây ung thư: Ngoại trừ,"Vật lý: tia X, tia cực tím, tia phóng xạ","Hoá học: thuốc lá, amian, hydrocarbon vòng,…","Sinh học: virus, vi khuẩn,…",Tất cả đều sai,D
-Tác nhân gây ung thư - Vật lý: (ngoại trừ),tia X,tia cực tím,tia phóng xạ,thuốc lá,D
-Tác nhân gây ung thư - Vật lý:,tia X,tia cực tím,tia phóng xạ,Tất đều đúng,D
-Tác nhân gây ung thư - Vật lý: (ngoại trừ),virus,tia X,tia cực tím,tia phóng xạ,A
-Tác nhân gây ung thư - Vật lý: (ngoại trừ),amian,tia X,tia cực tím,tia phóng xạ,A
-Tác nhân gây ung thư - Hoá học: (ngoại trừ),thuốc lá,amian,"hydrocarbon vòng,…",vi khuẩn,D
-Tác nhân gây ung thư - Hoá học: (ngoại trừ),thuốc lá,amian,"hydrocarbon vòng,…",Tất cả đều sai,D
-Tác nhân gây ung thư - Hoá học:,thuốc lá,amian,"hydrocarbon vòng,…",Tất cả đều đúng,D
-Tác nhân gây ung thư - Hoá học: (ngoại trừ),thuốc lá,amian,"hydrocarbon vòng,…",tia cực tím,D
-Tác nhân gây ung thư - Sinh học:,tia X,amian,"hydrocarbon vòng,…",virus,D
-Tác nhân gây ung thư - Sinh học:,tia X,amian,tia cực tím,vi khuẩn,D
-Điều trị gây ung thư gồm:,Phẫu thuật (surgery),Xạ trị (radiation therapy),Hoá trị (chemotherapy),Tất cả đều đúng,D
-Điều trị gây ung thư gồm:,Liệu pháp hormone (hormone therapy),Điều trị đích (targeted therapy),Liệu pháp miễn dịch (immunotherapy),Tất cả đều đúng,D
-Điều trị gây ung thư gồm:,Điều trị đích (targeted therapy),Liệu pháp miễn dịch (immunotherapy),Cấy ghép tế bào gốc (stem cell transplant),Tất cả đều đúng,D
-Hoá trị (sử dụng thuốc) khi:,"Không thể phẫu thuật hay xạ trị: ung thư máu, bạch cầu, lympho,…",Ung thư ở giai đoạn di căn,Tiêu diệt các tế bào ung thư còn sót sau phẫu thuật,Tất cả đều đúng,D
-Hoá trị (sử dụng thuốc) khi:,Ung thư ở giai đoạn di căn,Tiêu diệt các tế bào ung thư còn sót sau phẫu thuật,Hoặc làm giảm kích thước khối u trước khi phẫu thuật.,Tất cả đều đúng,D
-Phối hợp các thuốc để điều trị ung thư:,Tăng khả năng tiêu diệt tế bào ung thư,Tránh được kháng thuốc của tế bào ung thư,Thường phối hợp các thuốc có cơ chế khác nhau,Tất cả đều đúng,D
-Phối hợp các thuốc để điều trị ung thư:,Tránh được kháng thuốc của tế bào ung thư,Thường phối hợp các thuốc có cơ chế khác nhau,Không phối hợp các thuốc có cùng độc tính,Tất cả đều đúng,D
-Phối hợp các thuốc để điều trị ung thư: ngoại trừ,Tăng khả năng tiêu diệt tế bào ung thư,Tránh được kháng thuốc của tế bào ung thư,Thường phối hợp các thuốc có cơ chế khác nhau,Phải phối hợp các thuốc có cùng độc tính,D
-Điều trị gây ung thư gồm:,Phẫu thuật (surgery),Xạ trị (radiation therapy),Hoá trị (chemotherapy),Tất cả đều sai,
-Điều trị gây ung thư gồm:,Liệu pháp hormone (hormone therapy),Điều trị đích (targeted therapy),Liệu pháp miễn dịch (immunotherapy),Tất cả đều sai,
-Điều trị gây ung thư gồm:,Điều trị đích (targeted therapy),Liệu pháp miễn dịch (immunotherapy),Cấy ghép tế bào gốc (stem cell transplant),Tất cả đều sai,
-Hoá trị (sử dụng thuốc) khi: ngoại trừ,"Có thể phẫu thuật hay xạ trị: ung thư máu, bạch cầu, lympho,…",Ung thư ở giai đoạn di căn,Tiêu diệt các tế bào ung thư còn sót sau phẫu thuật,Tất cả đều đúng,A
-Hoá trị (sử dụng thuốc) khi: ngoại trừ,Ung thư ở giai đoạn di căn,Tiêu diệt các tế bào ung thư còn sót sau phẫu thuật,Hoặc làm tăng kích thước khối u trước khi phẫu thuật.,Tất cả đều đúng,C
-Phối hợp các thuốc để điều trị ung thư:,Giảm khả năng tiêu diệt tế bào ung thư,Tránh được kháng thuốc của tế bào ung thư,Thường phối hợp các thuốc có cơ chế khác nhau,Tất cả đều đúng,
-Phối hợp các thuốc để điều trị ung thư:,Tránh được kháng thuốc của tế bào ung thư,Thường phối hợp các thuốc có cơ chế giống nhau,Không phối hợp các thuốc có cùng độc tính,Tất cả đều đúng,
-Độc tính thuốc trị ung thư:,"Sút cân, gầy yếu, mệt mỏi, chán ăn.","Rối loạn tiêu hoá, buồn nôn, nôn mửa, rụng tóc.","Tuỷ xương: Hạn chế tạo hồng cầu, bạch cầu, tiểu cầu, gây thiếu máu, xuất huyết",Tất cả đều đúng,D
-Độc tính thuốc trị ung thư:,"Tuỷ xương: Hạn chế tạo hồng cầu, bạch cầu, tiểu cầu, gây thiếu máu, xuất huyết","Ảnh hưởng buồng trứng và tinh hoàn, dẫn đến vô sinh.",Gây ung thư thứ phát sau thời gian điều trị,Tất cả đều đúng,D
-Độc tính thuốc trị ung thư:,"Tăng cân, khoẻ, ăn ngon.","Rối loạn tiêu hoá, buồn nôn, nôn mửa, rụng tóc.","Tuỷ xương: Hạn chế tạo hồng cầu, bạch cầu, tiểu cầu, gây thiếu máu, xuất huyết",Tất cả đều đúng,
-Độc tính thuốc trị ung thư:,"Tuỷ xương: Tăng khả năng chế tạo hồng cầu, bạch cầu, tiểu cầu","Ảnh hưởng buồng trứng và tinh hoàn, dẫn đến vô sinh.",Gây ung thư thứ phát sau thời gian điều trị,Tất cả đều đúng,
-Cell cycle: chu kỳ tế bào gồm mấy pha:,3,4,5,6,B
-Cell cycle: chu kỳ tế bào gồm các pha:,G1: sinh trưởng của tế bào,S: tổng hợp DNA,G2: chuẩn bị cho phân bào và Mitosis (M): phân bào,Tất cả đều đúng,D
-Cell cycle: chu kỳ tế bào gồm các pha: ngoại trừ,G1: sinh trưởng của tế bào,S: tổng hợp DNA,G2: chuẩn bị cho phân bào và Mitosis (M): phân bào,Tất cả đều sai,D
-Cell cycle: chu kỳ tế bào – Kí hiệu G1 là:,sinh trưởng của tế bào,tổng hợp DNA,chuẩn bị cho phân bào,phân bào,A
-Cell cycle: chu kỳ tế bào – Kí hiệu S là:,sinh trưởng của tế bào,tổng hợp DNA,chuẩn bị cho phân bào,phân bào,B
-Cell cycle: chu kỳ tế bào – Kí hiệu G2 là:,sinh trưởng của tế bào,tổng hợp DNA,chuẩn bị cho phân bào,phân bào,C
-Cell cycle: chu kỳ tế bào – Kí hiệu M là:,sinh trưởng của tế bào,tổng hợp DNA,chuẩn bị cho phân bào,phân bào,D
-Thuốc trị ung thư phân thành mấy loại:,4,5,6,7,B
-Thuốc trị ung thư gồm:,Nhóm thuốc alkyl hoá,Dẫn xuất platin,Chất chống chuyển hoá,Tất cả đều đúng,D
-Thuốc trị ung thư gồm:,Chất chống chuyển hoá,Hợp chất tự nhiên,Kháng sinh chống ung thư,Tất cả đều đúng,D
-Động kinh gây ra bởi,"sự phóng lực thỉnh thoảng, bất thình lình, quá mức, nhanh chóng của tế bào chất xám",một vết loét trên niêm mạc dạ dày hay tá tràng của đường tiêu hóa,"thuốc có tác dụng gây sự hưng phấn, hồi phục lại các chức năng đã suy giảm do hệ TKTW bị ức chế",một nhóm các bệnh liên quan đến phân chia tế bào một cách vô tổ chức,A
-Cơn động kinh (seizures) là,biểu hiện lâm sàng của sự phóng lực bất thường và không kiểm soát được của các neuron ở não,"Kích thích cơ, nhiệt, điện… → tổn thương → viêm → phóng thích chất trung gian hóa học (bradykinin, prostaglandin, chất P) → đau",mất cân bằng giữa yếu tố bảo vệ và yếu tố gây loét,Tất cả đều đúng,A
-Cơn động kinh có mấy triệu chứng nào,3,4,5,6,B
-Cơn động kinh – triệu chứng cơn co giật gồm,co giật tại một vùng cơ thể hay toàn thân,"dị cảm, tê rần tại một vùng cơ thể hay các ảo giác giác quan","buồn nôn, cảm giác khó chịu ở dạ dày, giãn đồng tử","các hành vi bất thường, rối loạn trí nhớ, các động tác tự động",A
-Cơn động kinh – triệu chứng cảm giác gồm,co giật tại một vùng cơ thể hay toàn thân,"dị cảm, tê rần tại một vùng cơ thể hay các ảo giác giác quan","buồn nôn, cảm giác khó chịu ở dạ dày, giãn đồng tử","các hành vi bất thường, rối loạn trí nhớ, các động tác tự động",B
-Cơn động kinh – triệu chứng giao cảm gồm,co giật tại một vùng cơ thể hay toàn thân,"dị cảm, tê rần tại một vùng cơ thể hay các ảo giác giác quan","buồn nôn, cảm giác khó chịu ở dạ dày, giãn đồng tử","các hành vi bất thường, rối loạn trí nhớ, các động tác tự động",C
-Cơn động kinh – triệu chứng tâm thần gồm,co giật tại một vùng cơ thể hay toàn thân,"dị cảm, tê rần tại một vùng cơ thể hay các ảo giác giác quan","buồn nôn, cảm giác khó chịu ở dạ dày, giãn đồng tử","các hành vi bất thường, rối loạn trí nhớ, các động tác tự động",D
-Bệnh động kinh (epilepsy) – ngoại trừ:,Là sự tái phát của các cơn động kinh không yếu tố khởi phát (> 2 cơn),"Là tình trạng bệnh lý mãn tính, có thể có/không có nguyên nhân",Phải điều trị bằng thuốc chống động kinh,cải thiện cân bằng giữa yếu tố tấn công và bảo vệ,D
-Cơn động kinh – có co giật – ngoại trừ:,Co cứng co giật (tonic-clonic),Co cứng (tonic),Co giật (clonic),Giật cơ (myoclonic),D
-Cơn động kinh – có co giật – ngoại trừ:,Co cứng co giật (tonic-clonic),Co cứng (tonic),Co giật (clonic),Mất trương lực (atonic),D
-Cơn động kinh – có co giật:,Co cứng co giật (tonic-clonic),Vắng ý thức điển hình/không điển hình,Giật cơ (myoclonic),Mất trương lực (atonic),A
-Cơn động kinh – có co giật:,Co cứng (tonic),Vắng ý thức điển hình/không điển hình,Giật cơ (myoclonic),Mất trương lực (atonic),A
-Cơn động kinh – có co giật:,Co giật (clonic),Vắng ý thức điển hình/không điển hình,Giật cơ (myoclonic),Mất trương lực (atonic),A
-Cơn động kinh – không co giật:,Co cứng co giật (tonic-clonic),Co cứng (tonic),Co giật (clonic),Mất trương lực (atonic),D
-Cơn động kinh – không co giật:,Co cứng co giật (tonic-clonic),Co cứng (tonic),Co giật (clonic),Vắng ý thức điển hình/không điển hình,D
-Cơn động kinh – không co giật:,Co cứng co giật (tonic-clonic),Co cứng (tonic),Co giật (clonic),Giật cơ (myoclonic),D
-Động kinh có mấy loại:,2,3,4,5,A
-Động kinh cục bộ:,Là những cơn động kinh liên quan tới sự phóng lực quá mức của một phần của các tế bào thần kinh ở vỏ não hoặc dưới vỏ não ở một bên bán cầu dẫn tới những cơn rối loạn vận động một bên hay một phần cơ thể,"là những cơn động kinh liên quan tới sự phóng lực quá mức và lan rộng của tế bào thần kinh ở vỏ não hoặc dưới vỏ não ở cả 2 bán cầu khiến bệnh nhân mất ý thức và rối loạn thực vật: tuần hoàn, hô hấp, bài tiết… rối loạn vận động đều cả 2 bên dẫn tới co giật, co cứng","là những cơn động kinh toàn bộ nhưng không có những biểu hiện rối loạn vận động, thời gian thường rất ngắn và xảy ra nhiều lần. Động kinh cơn nhỏ thường xảy ra ở trẻ em 3 đến 9 tuổi.",Tất cả đều đúng,A
-Động kinh cục bộ:,Là những cơn động kinh liên quan tới sự phóng lực quá mức của một phần của các tế bào thần kinh ở vỏ não hoặc dưới vỏ não ở một bên bán cầu dẫn tới những cơn rối loạn vận động một bên hay một phần cơ thể,"là những cơn động kinh liên quan tới sự phóng lực quá mức và lan rộng của tế bào thần kinh ở vỏ não hoặc dưới vỏ não ở cả 2 bán cầu khiến bệnh nhân mất ý thức và rối loạn thực vật: tuần hoàn, hô hấp, bài tiết… rối loạn vận động đều cả 2 bên dẫn tới co giật, co cứng","là những cơn động kinh toàn bộ nhưng không có những biểu hiện rối loạn vận động, thời gian thường rất ngắn và xảy ra nhiều lần. Động kinh cơn nhỏ thường xảy ra ở trẻ em 3 đến 9 tuổi.",Tất cả đều sai,A
-Động kinh toàn bộ - Động kinh cơn lớn:,Là những cơn động kinh liên quan tới sự phóng lực quá mức của một phần của các tế bào thần kinh ở vỏ não hoặc dưới vỏ não ở một bên bán cầu dẫn tới những cơn rối loạn vận động một bên hay một phần cơ thể,"là những cơn động kinh liên quan tới sự phóng lực quá mức và lan rộng của tế bào thần kinh ở vỏ não hoặc dưới vỏ não ở cả 2 bán cầu khiến bệnh nhân mất ý thức và rối loạn thực vật: tuần hoàn, hô hấp, bài tiết… rối loạn vận động đều cả 2 bên dẫn tới co giật, co cứng","là những cơn động kinh toàn bộ nhưng không có những biểu hiện rối loạn vận động, thời gian thường rất ngắn và xảy ra nhiều lần. Động kinh cơn nhỏ thường xảy ra ở trẻ em 3 đến 9 tuổi.",Tất cả đều sai,B
-Động kinh toàn bộ - Động kinh cơn lớn:,Là những cơn động kinh liên quan tới sự phóng lực quá mức của một phần của các tế bào thần kinh ở vỏ não hoặc dưới vỏ não ở một bên bán cầu dẫn tới những cơn rối loạn vận động một bên hay một phần cơ thể,"là những cơn động kinh liên quan tới sự phóng lực quá mức và lan rộng của tế bào thần kinh ở vỏ não hoặc dưới vỏ não ở cả 2 bán cầu khiến bệnh nhân mất ý thức và rối loạn thực vật: tuần hoàn, hô hấp, bài tiết… rối loạn vận động đều cả 2 bên dẫn tới co giật, co cứng","là những cơn động kinh toàn bộ nhưng không có những biểu hiện rối loạn vận động, thời gian thường rất ngắn và xảy ra nhiều lần. Động kinh cơn nhỏ thường xảy ra ở trẻ em 3 đến 9 tuổi.",Tất cả đều đúng,B
-Động kinh toàn bộ - Động kinh cơn nhỏ:,Là những cơn động kinh liên quan tới sự phóng lực quá mức của một phần của các tế bào thần kinh ở vỏ não hoặc dưới vỏ não ở một bên bán cầu dẫn tới những cơn rối loạn vận động một bên hay một phần cơ thể,"là những cơn động kinh liên quan tới sự phóng lực quá mức và lan rộng của tế bào thần kinh ở vỏ não hoặc dưới vỏ não ở cả 2 bán cầu khiến bệnh nhân mất ý thức và rối loạn thực vật: tuần hoàn, hô hấp, bài tiết… rối loạn vận động đều cả 2 bên dẫn tới co giật, co cứng","là những cơn động kinh toàn bộ nhưng không có những biểu hiện rối loạn vận động, thời gian thường rất ngắn và xảy ra nhiều lần. Động kinh cơn nhỏ thường xảy ra ở trẻ em 3 đến 9 tuổi.",Tất cả đều đúng,C
-Động kinh toàn bộ - Động kinh cơn nhỏ:,Là những cơn động kinh liên quan tới sự phóng lực quá mức của một phần của các tế bào thần kinh ở vỏ não hoặc dưới vỏ não ở một bên bán cầu dẫn tới những cơn rối loạn vận động một bên hay một phần cơ thể,"là những cơn động kinh liên quan tới sự phóng lực quá mức và lan rộng của tế bào thần kinh ở vỏ não hoặc dưới vỏ não ở cả 2 bán cầu khiến bệnh nhân mất ý thức và rối loạn thực vật: tuần hoàn, hô hấp, bài tiết… rối loạn vận động đều cả 2 bên dẫn tới co giật, co cứng","là những cơn động kinh toàn bộ nhưng không có những biểu hiện rối loạn vận động, thời gian thường rất ngắn và xảy ra nhiều lần. Động kinh cơn nhỏ thường xảy ra ở trẻ em 3 đến 9 tuổi.",Tất cả đều sai,C
-Thuốc kích thích TKTW,"Là thuốc có tác dụng gây sự hưng phấn, hồi phục lại các chức năng đã suy giảm do hệ TKTW bị ức chế",Là một vết loét trên niêm mạc dạ dày hay tá tràng của đường tiêu hóa,"Sự phóng lực thỉnh thoảng, bất thình lình, quá mức, nhanh chóng của tế bào chất xám",Là một nhóm các bệnh liên quan đến phân chia tế bào một cách vô tổ chức,A
-Thuốc ↑ TKTW phân thành mấy loại,2,3,4,5,B
-Thuốc ↑ TKTW gồm các loại,Thuốc ưu tiên vỏ não,Thuốc ưu tiên hành tủy,Thuốc ưu tiên tủy sống,Tất cả đều đúng,D
-Thuốc ↑ TKTW gồm các loại: ngoại trừ,Thuốc ưu tiên vỏ não,Thuốc ưu tiên hành tủy,Thuốc ưu tiên tủy sống,Tất cả đều sai,D
-Thuốc ưu tiên vỏ não,Cafein,Camphor,Niketamid,Strychnin,A
-Thuốc ưu tiên vỏ não,Ephedrine,Camphor,Niketamid,Strychnin,A
-Thuốc ưu tiên hành tủy,Cafein,ephedrin,amphetamine,Camphor,D
-Thuốc ưu tiên hành tủy,Cafein,ephedrin,amphetamine,niketamid,D
-Thuốc ưu tiên tủy sống,Cafein,ephedrin,amphetamine,Strychnin,D
-"Phân loại thuốc ↑ TKTW, hình số 1 là:",Thuốc ưu tiên vỏ não,Thuốc ưu tiên hành tủy,Thuốc ưu tiên tủy sống,Tất cả đều đúng,A
-"Phân loại thuốc ↑ TKTW, hình số 2 là:",Thuốc ưu tiên vỏ não,Thuốc ưu tiên hành tủy,Thuốc ưu tiên tủy sống,Tất cả đều đúng,B
-"Phân loại thuốc ↑ TKTW, hình số 3 là:",Thuốc ưu tiên vỏ não,Thuốc ưu tiên hành tủy,Thuốc ưu tiên tủy sống,Tất cả đều đúng,C
-Nguyên nhân của trầm cảm có mấy yếu tố:,3,4,5,2,B
-Nguyên nhân của trầm cảm gồm:,Yếu tố sinh hóa,Yếu tố di truyền,Yếu tố nhân cách,Tất cả đều đúng,D
-Nguyên nhân của trầm cảm gồm: ngoại trừ,Yếu tố sinh hóa,Yếu tố di truyền,Yếu tố nhân cách,Tất cả đều sai,D
-Nguyên nhân của trầm cảm gồm:,Yếu tố môi trường,Yếu tố di truyền,Yếu tố nhân cách,Tất cả đều đúng,D
-Nguyên nhân của trầm cảm gồm: ngoại trừ,Yếu tố môi trường,Yếu tố di truyền,Yếu tố nhân cách,Tất cả đều sai,D
-Yếu tố sinh hóa,"Sự thiếu hụt serotonin và norepinephrine trong não → triệu chứng lo âu, dễ bực tức, mệt mỏi",Trầm cảm có thể di truyền,"Những người hay tự đánh giá thấp bản thân, dễ bị tác động bởi hoàn cảnh bất lợi, bi quan → dễ bị trầm cảm","Thường xuyên tiếp xúc cảnh bạo lực, sự ruồng bỏ, bị lạm dụng, nghèo khổ…",A
-Yếu tố di truyền,"Sự thiếu hụt serotonin và norepinephrine trong não → triệu chứng lo âu, dễ bực tức, mệt mỏi",Trầm cảm có thể di truyền,"Những người hay tự đánh giá thấp bản thân, dễ bị tác động bởi hoàn cảnh bất lợi, bi quan → dễ bị trầm cảm","Thường xuyên tiếp xúc cảnh bạo lực, sự ruồng bỏ, bị lạm dụng, nghèo khổ…",B
-Yếu tố nhân cách,"Sự thiếu hụt serotonin và norepinephrine trong não → triệu chứng lo âu, dễ bực tức, mệt mỏi",Trầm cảm có thể di truyền,"Những người hay tự đánh giá thấp bản thân, dễ bị tác động bởi hoàn cảnh bất lợi, bi quan → dễ bị trầm cảm","Thường xuyên tiếp xúc cảnh bạo lực, sự ruồng bỏ, bị lạm dụng, nghèo khổ…",C
-Yếu tố môi trường,"Sự thiếu hụt serotonin và norepinephrine trong não → triệu chứng lo âu, dễ bực tức, mệt mỏi",Trầm cảm có thể di truyền,"Những người hay tự đánh giá thấp bản thân, dễ bị tác động bởi hoàn cảnh bất lợi, bi quan → dễ bị trầm cảm","Thường xuyên tiếp xúc cảnh bạo lực, sự ruồng bỏ, bị lạm dụng, nghèo khổ…",D
-Thuốc chống trầm cảm gồm mấy loại,2,3,4,5,B
-Thuốc chống trầm cảm gồm,Thuốc chống trầm cảm 3 vòng (TCA),Thuốc ức chế monoaminoxidase (MAOI),Thuốc ức chế chọn lọc tái thu hồi serotonin (SSRI),Tất cả đều đúng,D
-Thuốc chống trầm cảm gồm: ngoại trừ,Thuốc chống trầm cảm 3 vòng (TCA),Thuốc ức chế monoaminoxidase (MAOI),Thuốc ức chế chọn lọc tái thu hồi serotonin (SSRI),Tất cả đều sai,D
-Ý nghĩa TCA:,Thuốc chống trầm cảm 3 vòng,Thuốc ức chế monoaminoxidase,Thuốc ức chế chọn lọc tái thu hồi serotonin,Tất cả đều đúng,A
-Ý nghĩa MAOI:,Thuốc chống trầm cảm 3 vòng,Thuốc ức chế monoaminoxidase,Thuốc ức chế chọn lọc tái thu hồi serotonin,Tất cả đều đúng,B
-Ý nghĩa SSRI:,Thuốc chống trầm cảm 3 vòng,Thuốc ức chế monoaminoxidase,Thuốc ức chế chọn lọc tái thu hồi serotonin,Tất cả đều đúng,C
-Hình 1 là thuốc ức chế,Thuốc chống trầm cảm 3 vòng,Thuốc ức chế monoaminoxidase,Thuốc ức chế chọn lọc tái thu hồi serotonin,Tất cả đều đúng,B
-Hình 2 là thuốc ức chế,Thuốc chống trầm cảm 3 vòng,Thuốc ức chế monoaminoxidase,Thuốc ức chế chọn lọc tái thu hồi serotonin,Tất cả đều đúng,C
-Đau có mấy loại,1,2,3,4,B
-Đau gồm các loại,Đau cấp tính,Đau mãn tính,Đau cấp tính và đau mãn tính đều đúng,"Sự phóng lực thỉnh thoảng, bất thình lình, quá mức, nhanh chóng của tế bào chất xám",C
-Đau cấp tính gồm (ngoại trừ),Đau sau phẫu thuật,Đau sau chấn thương,Đau sau bỏng,Tất đều sai,D
-Đau cấp tính gồm,Đau sau phẫu thuật,Đau sau chấn thương,Đau sau bỏng,Tất đều đúng,D
-Đau cấp tính gồm (ngoại trừ),Đau sau phẫu thuật,Đau sau chấn thương,Đau sau bỏng,"Đau lưng, cổ",D
-Đau cấp tính gồm (ngoại trừ),Đau sau phẫu thuật,Đau sau chấn thương,Đau sau bỏng,Đau cơ,D
-Đau cấp tính gồm (ngoại trừ),Đau sau phẫu thuật,Đau sau chấn thương,Đau sau bỏng,Đau sẹo,D
-Đau cấp tính gồm (ngoại trừ),Đau sau phẫu thuật,Đau sau chấn thương,Đau sau bỏng,Đau khung chậu mạn tính,D
-Đau cấp tính gồm,Đau sau phẫu thuật,"Đau lưng, cổ",Đau cơ,Đau sẹo,A
-Đau cấp tính gồm,Đau sau chấn thương,"Đau lưng, cổ",Đau cơ,Đau sẹo,A
-Đau cấp tính gồm,Đau sau bỏng,"Đau lưng, cổ",Đau cơ,Đau sẹo,A
-Đau mãn tính gồm,Tất cả đều đúng,"Đau lưng, cổ",Đau cơ,Đau sẹo,A
-Đau mãn tính gồm (ngoại trừ),Tất cả đều sai,"Đau lưng, cổ",Đau cơ,Đau sẹo,A
-Đau mãn tính gồm,"Đau lưng, cổ",Đau sau phẫu thuật,Đau sau chấn thương,Đau sau bỏng,A
-Đau mãn tính gồm,Đau cơ,Đau sau phẫu thuật,Đau sau chấn thương,Đau sau bỏng,A
-Đau mãn tính gồm,Đau sẹo,Đau sau phẫu thuật,Đau sau chấn thương,Đau sau bỏng,A
-Đau mãn tính gồm,Đau khung chậu mạn tính,Đau sau phẫu thuật,Đau sau chấn thương,Đau sau bỏng,A
-Loét dạ dày – tá tràng là gì?,Là một vết loét trên niêm mạc dạ dày hay tá tràng của đường tiêu hóa,"Sự phóng lực thỉnh thoảng, bất thình lình, quá mức, nhanh chóng của tế bào chất xám","Là thuốc có tác dụng gây sự hưng phấn, hồi phục lại các chức năng đã suy giảm do hệ TKTW bị ức chế",Là một nhóm các bệnh liên quan đến phân chia tế bào một cách vô tổ chức,A
-Triệu chứng của Loét dạ dày – tá tràng,"đau âm ỉ, nóng rát trong dạ dày.","Ít gặp: đầy hơi, ợ","Chán ăn, nôn, giảm cân",Tất cả đều đúng,D
-Triệu chứng của Loét dạ dày – tá tràng (ngoại trừ),"đau âm ỉ, nóng rát trong dạ dày.","Ít gặp: đầy hơi, ợ","Chán ăn, nôn, giảm cân",Tất cả đều sai,D
-Triệu chứng của Loét dạ dày – tá tràng (ngoại trừ),"đau âm ỉ, nóng rát trong dạ dày.","Ít gặp: đầy hơi, ợ","Chán ăn, nôn, giảm cân",ức chế tiền synap,D
-Triệu chứng của Loét dạ dày – tá tràng (ngoại trừ),"đau âm ỉ, nóng rát trong dạ dày.","Ít gặp: đầy hơi, ợ","Chán ăn, nôn, giảm cân",Ức chế trung tâm hô hấp,D
-Triệu chứng của Loét dạ dày – tá tràng (ngoại trừ),"đau âm ỉ, nóng rát trong dạ dày.","Ít gặp: đầy hơi, ợ","Chán ăn, nôn, giảm cân","Táo bón, gây nôn, buồn nôn",D
-Nguyên nhân của Loét dạ dày – tá tràng,Mất cân bằng giữa yếu tố bảo vệ và yếu tố gây loét,Các cơn co thắt có ảnh hưởng trên 2 quá trình: hưng phấn và ức chế hệ thần kinh,"Cảm giác: dị cảm, tê rần tại một vùng cơ thể hay các ảo giác giác quan",quá trình phân chia và phát triển mất kiểm soát,A
-Định nghĩa nôn:,là hành động mà các chất trong dạ dày ào ạt tuôn khỏi miệng ra ngoài,Là một vết loét trên niêm mạc dạ dày hay tá tràng của đường tiêu hóa,"Sự phóng lực thỉnh thoảng, bất thình lình, quá mức, nhanh chóng của tế bào chất xám","Là thuốc có tác dụng gây sự hưng phấn, hồi phục lại các chức năng đã suy giảm do hệ TKTW bị ức chế",A
-Mật là:,"chất lỏng có tính kiềm nhẹ, chứa cholesterol, acid mật, sắc tố, muối mật.",là hành động mà các chất trong dạ dày ào ạt tuôn khỏi miệng ra ngoài,Là một vết loét trên niêm mạc dạ dày hay tá tràng của đường tiêu hóa,"Sự phóng lực thỉnh thoảng, bất thình lình, quá mức, nhanh chóng của tế bào chất xám",A
-Muối mật là:,"chất diện hoạt, nhũ hóa các chất béo trong thức ăn để giúp cho sự tiêu hóa chúng.","chất lỏng có tính kiềm nhẹ, chứa cholesterol, acid mật, sắc tố, muối mật.",là hành động mà các chất trong dạ dày ào ạt tuôn khỏi miệng ra ngoài,Là một vết loét trên niêm mạc dạ dày hay tá tràng của đường tiêu hóa,A
-Tiêu chảy là:,sự bài tiết phân quá nhiều (người lớn trung bình 300g/ngày),thể chất phân lỏng (hơn 80% là nước),đi nhiều lần (hơn 3 lần/ngày).,Tất cả đều đúng,D
-Tiêu chảy là: (ngoại trừ),sự bài tiết phân quá nhiều (người lớn trung bình 300g/ngày),thể chất phân lỏng (hơn 80% là nước),đi nhiều lần (hơn 3 lần/ngày).,Tất cả đều sai,D
-Thuốc trị táo bón là:,Là triệu chứng thường khó xác định do số lần đi đại tiện thay đổi từ 3 lần/ngày đến 3 lần/tuần,"chất lỏng có tính kiềm nhẹ, chứa cholesterol, acid mật, sắc tố, muối mật.",là hành động mà các chất trong dạ dày ào ạt tuôn khỏi miệng ra ngoài,Là một vết loét trên niêm mạc dạ dày hay tá tràng của đường tiêu hóa,A
-Thuốc trị táo bón là:,Là triệu chứng thường khó xác định do số lần đi đại tiện thay đổi từ 3 lần/ngày đến 3 lần/tuần,Số lần đại tiện ít hơn 3 lần/tuần,"Không phải là bệnh mà là triệu chứng, có thể là hậu quả của nhiều bệnh",Tất cả đều đúng,D
-Thuốc trị táo bón là: (ngoại trừ),Là triệu chứng thường khó xác định do số lần đi đại tiện thay đổi từ 3 lần/ngày đến 3 lần/tuần,Số lần đại tiện ít hơn 3 lần/tuần,"Không phải là bệnh mà là triệu chứng, có thể là hậu quả của nhiều bệnh",Tất cả đều sai,D
-Bẩm sinh - Táo bón ở trẻ em thường do,Thần kinh,Chuyển hoá,Bất thường về giải phẫu,Tất cả đều đúng,D
-Bẩm sinh - Táo bón ở trẻ em thường do (ngoại trừ),Thần kinh,Chuyển hoá,Bất thường về giải phẫu,lo âu,D
-Tổn thương về thần kinh - Táo bón,Thần kinh,Chuyển hoá,Bất thường về giải phẫu,lo âu,D
-Tổn thương về thần kinh - Táo bón,chức năng đổ đầy và tống xuất của trực tràng,Chuyển hoá,Bất thường về giải phẫu,lo âu,D
-Tổn thương ruột và trực tràng - Táo bón,chức năng đổ đầy và tống xuất của trực tràng,Chuyển hoá,Bất thường về giải phẫu,lo âu,A
-Tổn thương ruột và trực tràng - Táo bón,chức năng đổ đầy và tống xuất của trực tràng,Chuyển hoá,Bất thường về giải phẫu,Tất cả đều đúng,A
-Tổn thương ruột và trực tràng - Táo bón,chức năng đổ đầy và tống xuất của trực tràng,Chuyển hoá,Bất thường về giải phẫu,Tất cả đều sai,A
-Do dùng thuốc - Táo bón,"Thuốc mê, thuốc kháng acid có nhôm",Chuyển hoá,Bất thường về giải phẫu,Tất cả đều sai,A
-Phụ nữ mang thai - Táo bón,Bào thai chèn ép ruột già,Chuyển hoá,Bất thường về giải phẫu,Tất cả đều sai,A
-Phụ nữ mang thai - Táo bón,Bào thai chèn ép ruột già,Chuyển hoá,Bất thường về giải phẫu,Tất cả đều đúng,A
-Tư thế - Táo bón,Bất động lâu ngày/ít vận động,Chuyển hoá,Bất thường về giải phẫu,Tất cả đều đúng,A
-Tư thế - Táo bón,Bất động lâu ngày/ít vận động,Chuyển hoá,Bất thường về giải phẫu,Tất cả đều sai,A
-Rối loạn hormon và chuyển hoá - Táo bón,"Có thai, thiểu năng tuyến giáp, cường Ca huyết",Chuyển hoá,Bất thường về giải phẫu,Tất cả đều sai,A
-Rối loạn hormon và chuyển hoá - Táo bón,"Có thai, thiểu năng tuyến giáp, cường Ca huyết",Chuyển hoá,Bất thường về giải phẫu,Tất cả đều đúng,A
-Thuốc nhuận-tẩy là,Thuốc giúp cho việc tạo phân và tống xuất phân dễ dàng,Là triệu chứng thường khó xác định do số lần đi đại tiện thay đổi từ 3 lần/ngày đến 3 lần/tuần,Số lần đại tiện ít hơn 3 lần/tuần,"Không phải là bệnh mà là triệu chứng, có thể là hậu quả của nhiều bệnh",A
+﻿Question,Type,Image,A,B,C,D,Answer
+Ung thư (cancer) (UT) là:,choice,,"là một nhóm các bệnh liên quan đến phân chia tế bào một cách vô tổ chức,",không chịu sự kiểm soát của cơ chế điều khiển bình thường của cơ thể,"Các tế bào UT tạo thành khối u tiếp tục phát triển, tốc độ phân bào gia tăng xâm lấn vào các tổ chức lân cận, di căn đến các hạch bạch huyết hoặc các tạng khác của cơ thể.",Tất cả đều đúng,D
+Ung thư (cancer) (UT) là: ngoại trừ,choice,,"là một nhóm các bệnh liên quan đến phân chia tế bào một cách vô tổ chức,",không chịu sự kiểm soát của cơ chế điều khiển bình thường của cơ thể,"Các tế bào UT tạo thành khối u tiếp tục phát triển, tốc độ phân bào gia tăng xâm lấn vào các tổ chức lân cận, di căn đến các hạch bạch huyết hoặc các tạng khác của cơ thể.",Tất cả đều sai,D
+Ung thư (cancer) (UT) là: ngoại trừ,choice,,"là một nhóm các bệnh liên quan đến phân chia tế bào một cách vô tổ chức,",không chịu sự kiểm soát của cơ chế điều khiển bình thường của cơ thể,"Các tế bào UT tạo thành khối u tiếp tục phát triển, tốc độ phân bào gia tăng xâm lấn vào các tổ chức lân cận, di căn đến các hạch bạch huyết hoặc các tạng khác của cơ thể.","Là thuốc có tác dụng gây sự hưng phấn, hồi phục lại các chức năng đã suy giảm do hệ TKTW bị ức chế",D
+Ung thư (cancer) (UT) là: ngoại trừ,choice,,"là một nhóm các bệnh liên quan đến phân chia tế bào một cách vô tổ chức,",không chịu sự kiểm soát của cơ chế điều khiển bình thường của cơ thể,"Các tế bào UT tạo thành khối u tiếp tục phát triển, tốc độ phân bào gia tăng xâm lấn vào các tổ chức lân cận, di căn đến các hạch bạch huyết hoặc các tạng khác của cơ thể.",Là một vết loét trên niêm mạc dạ dày hay tá tràng của đường tiêu hóa,D
+Ung thư (cancer) (UT) là: ngoại trừ,choice,,"là một nhóm các bệnh liên quan đến phân chia tế bào một cách vô tổ chức,",không chịu sự kiểm soát của cơ chế điều khiển bình thường của cơ thể,"Các tế bào UT tạo thành khối u tiếp tục phát triển, tốc độ phân bào gia tăng xâm lấn vào các tổ chức lân cận, di căn đến các hạch bạch huyết hoặc các tạng khác của cơ thể.","Là “sự phóng lực thình thoảng, bất thình lình, quá mức, nhanh chóng của tế bào chất xám”",D
+Khối u lành tính,choice,,"U có vỏ bọc xung quanh, có ranh giới rõ","Thường chỉ phát triển chậm tại chỗ, không di căn, không xâm lấn sang các mô khác.",Tất cả đều sai,Tất cả đều đúng,
+Khối u ác tính,choice,,"U thường không có ranh giới rõ ràng và phát triển rất nhanh, di căn xa và xâm lấn vào các cơ quan khác",Khối u ác tính đe dọa trực tiếp đến tính mạng của con người.,Tất cả đều sai,Tất cả đều đúng,
+Tác nhân gây ung thư,choice,,"Vật lý: tia X, tia cực tím, tia phóng xạ","Hoá học: thuốc lá, amian, hydrocarbon vòng,…","Sinh học: virus, vi khuẩn,…",Tất cả đều đúng,D
+Tác nhân gây ung thư: Ngoại trừ,choice,,"Vật lý: tia X, tia cực tím, tia phóng xạ","Hoá học: thuốc lá, amian, hydrocarbon vòng,…","Sinh học: virus, vi khuẩn,…",Tất cả đều sai,D
+Tác nhân gây ung thư - Vật lý: (ngoại trừ),choice,,tia X,tia cực tím,tia phóng xạ,thuốc lá,D
+Tác nhân gây ung thư - Vật lý:,choice,,tia X,tia cực tím,tia phóng xạ,Tất đều đúng,D
+Tác nhân gây ung thư - Vật lý: (ngoại trừ),choice,,virus,tia X,tia cực tím,tia phóng xạ,A
+Tác nhân gây ung thư - Vật lý: (ngoại trừ),choice,,amian,tia X,tia cực tím,tia phóng xạ,A
+Tác nhân gây ung thư - Hoá học: (ngoại trừ),choice,,thuốc lá,amian,"hydrocarbon vòng,…",vi khuẩn,D
+Tác nhân gây ung thư - Hoá học: (ngoại trừ),choice,,thuốc lá,amian,"hydrocarbon vòng,…",Tất cả đều sai,D
+Tác nhân gây ung thư - Hoá học:,choice,,thuốc lá,amian,"hydrocarbon vòng,…",Tất cả đều đúng,D
+Tác nhân gây ung thư - Hoá học: (ngoại trừ),choice,,thuốc lá,amian,"hydrocarbon vòng,…",tia cực tím,D
+Tác nhân gây ung thư - Sinh học:,choice,,tia X,amian,"hydrocarbon vòng,…",virus,D
+Tác nhân gây ung thư - Sinh học:,choice,,tia X,amian,tia cực tím,vi khuẩn,D
+Điều trị gây ung thư gồm:,choice,,Phẫu thuật (surgery),Xạ trị (radiation therapy),Hoá trị (chemotherapy),Tất cả đều đúng,D
+Điều trị gây ung thư gồm:,choice,,Liệu pháp hormone (hormone therapy),Điều trị đích (targeted therapy),Liệu pháp miễn dịch (immunotherapy),Tất cả đều đúng,D
+Điều trị gây ung thư gồm:,choice,,Điều trị đích (targeted therapy),Liệu pháp miễn dịch (immunotherapy),Cấy ghép tế bào gốc (stem cell transplant),Tất cả đều đúng,D
+Hoá trị (sử dụng thuốc) khi:,choice,,"Không thể phẫu thuật hay xạ trị: ung thư máu, bạch cầu, lympho,…",Ung thư ở giai đoạn di căn,Tiêu diệt các tế bào ung thư còn sót sau phẫu thuật,Tất cả đều đúng,D
+Hoá trị (sử dụng thuốc) khi:,choice,,Ung thư ở giai đoạn di căn,Tiêu diệt các tế bào ung thư còn sót sau phẫu thuật,Hoặc làm giảm kích thước khối u trước khi phẫu thuật.,Tất cả đều đúng,D
+Phối hợp các thuốc để điều trị ung thư:,choice,,Tăng khả năng tiêu diệt tế bào ung thư,Tránh được kháng thuốc của tế bào ung thư,Thường phối hợp các thuốc có cơ chế khác nhau,Tất cả đều đúng,D
+Phối hợp các thuốc để điều trị ung thư:,choice,,Tránh được kháng thuốc của tế bào ung thư,Thường phối hợp các thuốc có cơ chế khác nhau,Không phối hợp các thuốc có cùng độc tính,Tất cả đều đúng,D
+Phối hợp các thuốc để điều trị ung thư: ngoại trừ,choice,,Tăng khả năng tiêu diệt tế bào ung thư,Tránh được kháng thuốc của tế bào ung thư,Thường phối hợp các thuốc có cơ chế khác nhau,Phải phối hợp các thuốc có cùng độc tính,D
+Điều trị gây ung thư gồm:,choice,,Phẫu thuật (surgery),Xạ trị (radiation therapy),Hoá trị (chemotherapy),Tất cả đều sai,
+Điều trị gây ung thư gồm:,choice,,Liệu pháp hormone (hormone therapy),Điều trị đích (targeted therapy),Liệu pháp miễn dịch (immunotherapy),Tất cả đều sai,
+Điều trị gây ung thư gồm:,choice,,Điều trị đích (targeted therapy),Liệu pháp miễn dịch (immunotherapy),Cấy ghép tế bào gốc (stem cell transplant),Tất cả đều sai,
+Hoá trị (sử dụng thuốc) khi: ngoại trừ,choice,,"Có thể phẫu thuật hay xạ trị: ung thư máu, bạch cầu, lympho,…",Ung thư ở giai đoạn di căn,Tiêu diệt các tế bào ung thư còn sót sau phẫu thuật,Tất cả đều đúng,A
+Hoá trị (sử dụng thuốc) khi: ngoại trừ,choice,,Ung thư ở giai đoạn di căn,Tiêu diệt các tế bào ung thư còn sót sau phẫu thuật,Hoặc làm tăng kích thước khối u trước khi phẫu thuật.,Tất cả đều đúng,C
+Phối hợp các thuốc để điều trị ung thư:,choice,,Giảm khả năng tiêu diệt tế bào ung thư,Tránh được kháng thuốc của tế bào ung thư,Thường phối hợp các thuốc có cơ chế khác nhau,Tất cả đều đúng,
+Phối hợp các thuốc để điều trị ung thư:,choice,,Tránh được kháng thuốc của tế bào ung thư,Thường phối hợp các thuốc có cơ chế giống nhau,Không phối hợp các thuốc có cùng độc tính,Tất cả đều đúng,
+Độc tính thuốc trị ung thư:,choice,,"Sút cân, gầy yếu, mệt mỏi, chán ăn.","Rối loạn tiêu hoá, buồn nôn, nôn mửa, rụng tóc.","Tuỷ xương: Hạn chế tạo hồng cầu, bạch cầu, tiểu cầu, gây thiếu máu, xuất huyết",Tất cả đều đúng,D
+Độc tính thuốc trị ung thư:,choice,,"Tuỷ xương: Hạn chế tạo hồng cầu, bạch cầu, tiểu cầu, gây thiếu máu, xuất huyết","Ảnh hưởng buồng trứng và tinh hoàn, dẫn đến vô sinh.",Gây ung thư thứ phát sau thời gian điều trị,Tất cả đều đúng,D
+Độc tính thuốc trị ung thư:,choice,,"Tăng cân, khoẻ, ăn ngon.","Rối loạn tiêu hoá, buồn nôn, nôn mửa, rụng tóc.","Tuỷ xương: Hạn chế tạo hồng cầu, bạch cầu, tiểu cầu, gây thiếu máu, xuất huyết",Tất cả đều đúng,
+Độc tính thuốc trị ung thư:,choice,,"Tuỷ xương: Tăng khả năng chế tạo hồng cầu, bạch cầu, tiểu cầu","Ảnh hưởng buồng trứng và tinh hoàn, dẫn đến vô sinh.",Gây ung thư thứ phát sau thời gian điều trị,Tất cả đều đúng,
+Cell cycle: chu kỳ tế bào gồm mấy pha:,choice,,3,4,5,6,B
+Cell cycle: chu kỳ tế bào gồm các pha:,choice,,G1: sinh trưởng của tế bào,S: tổng hợp DNA,G2: chuẩn bị cho phân bào và Mitosis (M): phân bào,Tất cả đều đúng,D
+Cell cycle: chu kỳ tế bào gồm các pha: ngoại trừ,choice,,G1: sinh trưởng của tế bào,S: tổng hợp DNA,G2: chuẩn bị cho phân bào và Mitosis (M): phân bào,Tất cả đều sai,D
+Cell cycle: chu kỳ tế bào – Kí hiệu G1 là:,choice,,sinh trưởng của tế bào,tổng hợp DNA,chuẩn bị cho phân bào,phân bào,A
+Cell cycle: chu kỳ tế bào – Kí hiệu S là:,choice,,sinh trưởng của tế bào,tổng hợp DNA,chuẩn bị cho phân bào,phân bào,B
+Cell cycle: chu kỳ tế bào – Kí hiệu G2 là:,choice,,sinh trưởng của tế bào,tổng hợp DNA,chuẩn bị cho phân bào,phân bào,C
+Cell cycle: chu kỳ tế bào – Kí hiệu M là:,choice,,sinh trưởng của tế bào,tổng hợp DNA,chuẩn bị cho phân bào,phân bào,D
+Thuốc trị ung thư phân thành mấy loại:,choice,,4,5,6,7,B
+Thuốc trị ung thư gồm:,choice,,Nhóm thuốc alkyl hoá,Dẫn xuất platin,Chất chống chuyển hoá,Tất cả đều đúng,D
+Thuốc trị ung thư gồm:,choice,,Chất chống chuyển hoá,Hợp chất tự nhiên,Kháng sinh chống ung thư,Tất cả đều đúng,D
+Động kinh gây ra bởi,choice,,"sự phóng lực thỉnh thoảng, bất thình lình, quá mức, nhanh chóng của tế bào chất xám",một vết loét trên niêm mạc dạ dày hay tá tràng của đường tiêu hóa,"thuốc có tác dụng gây sự hưng phấn, hồi phục lại các chức năng đã suy giảm do hệ TKTW bị ức chế",một nhóm các bệnh liên quan đến phân chia tế bào một cách vô tổ chức,A
+Cơn động kinh (seizures) là,choice,,biểu hiện lâm sàng của sự phóng lực bất thường và không kiểm soát được của các neuron ở não,"Kích thích cơ, nhiệt, điện… → tổn thương → viêm → phóng thích chất trung gian hóa học (bradykinin, prostaglandin, chất P) → đau",mất cân bằng giữa yếu tố bảo vệ và yếu tố gây loét,Tất cả đều đúng,A
+Cơn động kinh có mấy triệu chứng nào,choice,,3,4,5,6,B
+Cơn động kinh – triệu chứng cơn co giật gồm,choice,,co giật tại một vùng cơ thể hay toàn thân,"dị cảm, tê rần tại một vùng cơ thể hay các ảo giác giác quan","buồn nôn, cảm giác khó chịu ở dạ dày, giãn đồng tử","các hành vi bất thường, rối loạn trí nhớ, các động tác tự động",A
+Cơn động kinh – triệu chứng cảm giác gồm,choice,,co giật tại một vùng cơ thể hay toàn thân,"dị cảm, tê rần tại một vùng cơ thể hay các ảo giác giác quan","buồn nôn, cảm giác khó chịu ở dạ dày, giãn đồng tử","các hành vi bất thường, rối loạn trí nhớ, các động tác tự động",B
+Cơn động kinh – triệu chứng giao cảm gồm,choice,,co giật tại một vùng cơ thể hay toàn thân,"dị cảm, tê rần tại một vùng cơ thể hay các ảo giác giác quan","buồn nôn, cảm giác khó chịu ở dạ dày, giãn đồng tử","các hành vi bất thường, rối loạn trí nhớ, các động tác tự động",C
+Cơn động kinh – triệu chứng tâm thần gồm,choice,,co giật tại một vùng cơ thể hay toàn thân,"dị cảm, tê rần tại một vùng cơ thể hay các ảo giác giác quan","buồn nôn, cảm giác khó chịu ở dạ dày, giãn đồng tử","các hành vi bất thường, rối loạn trí nhớ, các động tác tự động",D
+Bệnh động kinh (epilepsy) – ngoại trừ:,choice,,Là sự tái phát của các cơn động kinh không yếu tố khởi phát (> 2 cơn),"Là tình trạng bệnh lý mãn tính, có thể có/không có nguyên nhân",Phải điều trị bằng thuốc chống động kinh,cải thiện cân bằng giữa yếu tố tấn công và bảo vệ,D
+Cơn động kinh – có co giật – ngoại trừ:,choice,,Co cứng co giật (tonic-clonic),Co cứng (tonic),Co giật (clonic),Giật cơ (myoclonic),D
+Cơn động kinh – có co giật – ngoại trừ:,choice,,Co cứng co giật (tonic-clonic),Co cứng (tonic),Co giật (clonic),Mất trương lực (atonic),D
+Cơn động kinh – có co giật:,choice,,Co cứng co giật (tonic-clonic),Vắng ý thức điển hình/không điển hình,Giật cơ (myoclonic),Mất trương lực (atonic),A
+Cơn động kinh – có co giật:,choice,,Co cứng (tonic),Vắng ý thức điển hình/không điển hình,Giật cơ (myoclonic),Mất trương lực (atonic),A
+Cơn động kinh – có co giật:,choice,,Co giật (clonic),Vắng ý thức điển hình/không điển hình,Giật cơ (myoclonic),Mất trương lực (atonic),A
+Cơn động kinh – không co giật:,choice,,Co cứng co giật (tonic-clonic),Co cứng (tonic),Co giật (clonic),Mất trương lực (atonic),D
+Cơn động kinh – không co giật:,choice,,Co cứng co giật (tonic-clonic),Co cứng (tonic),Co giật (clonic),Vắng ý thức điển hình/không điển hình,D
+Cơn động kinh – không co giật:,choice,,Co cứng co giật (tonic-clonic),Co cứng (tonic),Co giật (clonic),Giật cơ (myoclonic),D
+Động kinh có mấy loại:,choice,,2,3,4,5,A
+Động kinh cục bộ:,choice,,Là những cơn động kinh liên quan tới sự phóng lực quá mức của một phần của các tế bào thần kinh ở vỏ não hoặc dưới vỏ não ở một bên bán cầu dẫn tới những cơn rối loạn vận động một bên hay một phần cơ thể,"là những cơn động kinh liên quan tới sự phóng lực quá mức và lan rộng của tế bào thần kinh ở vỏ não hoặc dưới vỏ não ở cả 2 bán cầu khiến bệnh nhân mất ý thức và rối loạn thực vật: tuần hoàn, hô hấp, bài tiết… rối loạn vận động đều cả 2 bên dẫn tới co giật, co cứng","là những cơn động kinh toàn bộ nhưng không có những biểu hiện rối loạn vận động, thời gian thường rất ngắn và xảy ra nhiều lần. Động kinh cơn nhỏ thường xảy ra ở trẻ em 3 đến 9 tuổi.",Tất cả đều đúng,A
+Động kinh cục bộ:,choice,,Là những cơn động kinh liên quan tới sự phóng lực quá mức của một phần của các tế bào thần kinh ở vỏ não hoặc dưới vỏ não ở một bên bán cầu dẫn tới những cơn rối loạn vận động một bên hay một phần cơ thể,"là những cơn động kinh liên quan tới sự phóng lực quá mức và lan rộng của tế bào thần kinh ở vỏ não hoặc dưới vỏ não ở cả 2 bán cầu khiến bệnh nhân mất ý thức và rối loạn thực vật: tuần hoàn, hô hấp, bài tiết… rối loạn vận động đều cả 2 bên dẫn tới co giật, co cứng","là những cơn động kinh toàn bộ nhưng không có những biểu hiện rối loạn vận động, thời gian thường rất ngắn và xảy ra nhiều lần. Động kinh cơn nhỏ thường xảy ra ở trẻ em 3 đến 9 tuổi.",Tất cả đều sai,A
+Động kinh toàn bộ - Động kinh cơn lớn:,choice,,Là những cơn động kinh liên quan tới sự phóng lực quá mức của một phần của các tế bào thần kinh ở vỏ não hoặc dưới vỏ não ở một bên bán cầu dẫn tới những cơn rối loạn vận động một bên hay một phần cơ thể,"là những cơn động kinh liên quan tới sự phóng lực quá mức và lan rộng của tế bào thần kinh ở vỏ não hoặc dưới vỏ não ở cả 2 bán cầu khiến bệnh nhân mất ý thức và rối loạn thực vật: tuần hoàn, hô hấp, bài tiết… rối loạn vận động đều cả 2 bên dẫn tới co giật, co cứng","là những cơn động kinh toàn bộ nhưng không có những biểu hiện rối loạn vận động, thời gian thường rất ngắn và xảy ra nhiều lần. Động kinh cơn nhỏ thường xảy ra ở trẻ em 3 đến 9 tuổi.",Tất cả đều sai,B
+Động kinh toàn bộ - Động kinh cơn lớn:,choice,,Là những cơn động kinh liên quan tới sự phóng lực quá mức của một phần của các tế bào thần kinh ở vỏ não hoặc dưới vỏ não ở một bên bán cầu dẫn tới những cơn rối loạn vận động một bên hay một phần cơ thể,"là những cơn động kinh liên quan tới sự phóng lực quá mức và lan rộng của tế bào thần kinh ở vỏ não hoặc dưới vỏ não ở cả 2 bán cầu khiến bệnh nhân mất ý thức và rối loạn thực vật: tuần hoàn, hô hấp, bài tiết… rối loạn vận động đều cả 2 bên dẫn tới co giật, co cứng","là những cơn động kinh toàn bộ nhưng không có những biểu hiện rối loạn vận động, thời gian thường rất ngắn và xảy ra nhiều lần. Động kinh cơn nhỏ thường xảy ra ở trẻ em 3 đến 9 tuổi.",Tất cả đều đúng,B
+Động kinh toàn bộ - Động kinh cơn nhỏ:,choice,,Là những cơn động kinh liên quan tới sự phóng lực quá mức của một phần của các tế bào thần kinh ở vỏ não hoặc dưới vỏ não ở một bên bán cầu dẫn tới những cơn rối loạn vận động một bên hay một phần cơ thể,"là những cơn động kinh liên quan tới sự phóng lực quá mức và lan rộng của tế bào thần kinh ở vỏ não hoặc dưới vỏ não ở cả 2 bán cầu khiến bệnh nhân mất ý thức và rối loạn thực vật: tuần hoàn, hô hấp, bài tiết… rối loạn vận động đều cả 2 bên dẫn tới co giật, co cứng","là những cơn động kinh toàn bộ nhưng không có những biểu hiện rối loạn vận động, thời gian thường rất ngắn và xảy ra nhiều lần. Động kinh cơn nhỏ thường xảy ra ở trẻ em 3 đến 9 tuổi.",Tất cả đều đúng,C
+Động kinh toàn bộ - Động kinh cơn nhỏ:,choice,,Là những cơn động kinh liên quan tới sự phóng lực quá mức của một phần của các tế bào thần kinh ở vỏ não hoặc dưới vỏ não ở một bên bán cầu dẫn tới những cơn rối loạn vận động một bên hay một phần cơ thể,"là những cơn động kinh liên quan tới sự phóng lực quá mức và lan rộng của tế bào thần kinh ở vỏ não hoặc dưới vỏ não ở cả 2 bán cầu khiến bệnh nhân mất ý thức và rối loạn thực vật: tuần hoàn, hô hấp, bài tiết… rối loạn vận động đều cả 2 bên dẫn tới co giật, co cứng","là những cơn động kinh toàn bộ nhưng không có những biểu hiện rối loạn vận động, thời gian thường rất ngắn và xảy ra nhiều lần. Động kinh cơn nhỏ thường xảy ra ở trẻ em 3 đến 9 tuổi.",Tất cả đều sai,C
+Thuốc kích thích TKTW,choice,,"Là thuốc có tác dụng gây sự hưng phấn, hồi phục lại các chức năng đã suy giảm do hệ TKTW bị ức chế",Là một vết loét trên niêm mạc dạ dày hay tá tràng của đường tiêu hóa,"Sự phóng lực thỉnh thoảng, bất thình lình, quá mức, nhanh chóng của tế bào chất xám",Là một nhóm các bệnh liên quan đến phân chia tế bào một cách vô tổ chức,A
+Thuốc ↑ TKTW phân thành mấy loại,choice,,2,3,4,5,B
+Thuốc ↑ TKTW gồm các loại,choice,,Thuốc ưu tiên vỏ não,Thuốc ưu tiên hành tủy,Thuốc ưu tiên tủy sống,Tất cả đều đúng,D
+Thuốc ↑ TKTW gồm các loại: ngoại trừ,choice,,Thuốc ưu tiên vỏ não,Thuốc ưu tiên hành tủy,Thuốc ưu tiên tủy sống,Tất cả đều sai,D
+Thuốc ưu tiên vỏ não,choice,,Cafein,Camphor,Niketamid,Strychnin,A
+Thuốc ưu tiên vỏ não,choice,,Ephedrine,Camphor,Niketamid,Strychnin,A
+Thuốc ưu tiên hành tủy,choice,,Cafein,ephedrin,amphetamine,Camphor,D
+Thuốc ưu tiên hành tủy,choice,,Cafein,ephedrin,amphetamine,niketamid,D
+Thuốc ưu tiên tủy sống,choice,,Cafein,ephedrin,amphetamine,Strychnin,D
+"Phân loại thuốc ↑ TKTW, hình số 1 là:",choice,,Thuốc ưu tiên vỏ não,Thuốc ưu tiên hành tủy,Thuốc ưu tiên tủy sống,Tất cả đều đúng,A
+"Phân loại thuốc ↑ TKTW, hình số 2 là:",choice,,Thuốc ưu tiên vỏ não,Thuốc ưu tiên hành tủy,Thuốc ưu tiên tủy sống,Tất cả đều đúng,B
+"Phân loại thuốc ↑ TKTW, hình số 3 là:",choice,,Thuốc ưu tiên vỏ não,Thuốc ưu tiên hành tủy,Thuốc ưu tiên tủy sống,Tất cả đều đúng,C
+Nguyên nhân của trầm cảm có mấy yếu tố:,choice,,3,4,5,2,B
+Nguyên nhân của trầm cảm gồm:,choice,,Yếu tố sinh hóa,Yếu tố di truyền,Yếu tố nhân cách,Tất cả đều đúng,D
+Nguyên nhân của trầm cảm gồm: ngoại trừ,choice,,Yếu tố sinh hóa,Yếu tố di truyền,Yếu tố nhân cách,Tất cả đều sai,D
+Nguyên nhân của trầm cảm gồm:,choice,,Yếu tố môi trường,Yếu tố di truyền,Yếu tố nhân cách,Tất cả đều đúng,D
+Nguyên nhân của trầm cảm gồm: ngoại trừ,choice,,Yếu tố môi trường,Yếu tố di truyền,Yếu tố nhân cách,Tất cả đều sai,D
+Yếu tố sinh hóa,choice,,"Sự thiếu hụt serotonin và norepinephrine trong não → triệu chứng lo âu, dễ bực tức, mệt mỏi",Trầm cảm có thể di truyền,"Những người hay tự đánh giá thấp bản thân, dễ bị tác động bởi hoàn cảnh bất lợi, bi quan → dễ bị trầm cảm","Thường xuyên tiếp xúc cảnh bạo lực, sự ruồng bỏ, bị lạm dụng, nghèo khổ…",A
+Yếu tố di truyền,choice,,"Sự thiếu hụt serotonin và norepinephrine trong não → triệu chứng lo âu, dễ bực tức, mệt mỏi",Trầm cảm có thể di truyền,"Những người hay tự đánh giá thấp bản thân, dễ bị tác động bởi hoàn cảnh bất lợi, bi quan → dễ bị trầm cảm","Thường xuyên tiếp xúc cảnh bạo lực, sự ruồng bỏ, bị lạm dụng, nghèo khổ…",B
+Yếu tố nhân cách,choice,,"Sự thiếu hụt serotonin và norepinephrine trong não → triệu chứng lo âu, dễ bực tức, mệt mỏi",Trầm cảm có thể di truyền,"Những người hay tự đánh giá thấp bản thân, dễ bị tác động bởi hoàn cảnh bất lợi, bi quan → dễ bị trầm cảm","Thường xuyên tiếp xúc cảnh bạo lực, sự ruồng bỏ, bị lạm dụng, nghèo khổ…",C
+Yếu tố môi trường,choice,,"Sự thiếu hụt serotonin và norepinephrine trong não → triệu chứng lo âu, dễ bực tức, mệt mỏi",Trầm cảm có thể di truyền,"Những người hay tự đánh giá thấp bản thân, dễ bị tác động bởi hoàn cảnh bất lợi, bi quan → dễ bị trầm cảm","Thường xuyên tiếp xúc cảnh bạo lực, sự ruồng bỏ, bị lạm dụng, nghèo khổ…",D
+Thuốc chống trầm cảm gồm mấy loại,choice,,2,3,4,5,B
+Thuốc chống trầm cảm gồm,choice,,Thuốc chống trầm cảm 3 vòng (TCA),Thuốc ức chế monoaminoxidase (MAOI),Thuốc ức chế chọn lọc tái thu hồi serotonin (SSRI),Tất cả đều đúng,D
+Thuốc chống trầm cảm gồm: ngoại trừ,choice,,Thuốc chống trầm cảm 3 vòng (TCA),Thuốc ức chế monoaminoxidase (MAOI),Thuốc ức chế chọn lọc tái thu hồi serotonin (SSRI),Tất cả đều sai,D
+Ý nghĩa TCA:,choice,,Thuốc chống trầm cảm 3 vòng,Thuốc ức chế monoaminoxidase,Thuốc ức chế chọn lọc tái thu hồi serotonin,Tất cả đều đúng,A
+Ý nghĩa MAOI:,choice,,Thuốc chống trầm cảm 3 vòng,Thuốc ức chế monoaminoxidase,Thuốc ức chế chọn lọc tái thu hồi serotonin,Tất cả đều đúng,B
+Ý nghĩa SSRI:,choice,,Thuốc chống trầm cảm 3 vòng,Thuốc ức chế monoaminoxidase,Thuốc ức chế chọn lọc tái thu hồi serotonin,Tất cả đều đúng,C
+Hình 1 là thuốc ức chế,choice,,Thuốc chống trầm cảm 3 vòng,Thuốc ức chế monoaminoxidase,Thuốc ức chế chọn lọc tái thu hồi serotonin,Tất cả đều đúng,B
+Hình 2 là thuốc ức chế,choice,,Thuốc chống trầm cảm 3 vòng,Thuốc ức chế monoaminoxidase,Thuốc ức chế chọn lọc tái thu hồi serotonin,Tất cả đều đúng,C
+Đau có mấy loại,choice,,1,2,3,4,B
+Đau gồm các loại,choice,,Đau cấp tính,Đau mãn tính,Đau cấp tính và đau mãn tính đều đúng,"Sự phóng lực thỉnh thoảng, bất thình lình, quá mức, nhanh chóng của tế bào chất xám",C
+Đau cấp tính gồm (ngoại trừ),choice,,Đau sau phẫu thuật,Đau sau chấn thương,Đau sau bỏng,Tất đều sai,D
+Đau cấp tính gồm,choice,,Đau sau phẫu thuật,Đau sau chấn thương,Đau sau bỏng,Tất đều đúng,D
+Đau cấp tính gồm (ngoại trừ),choice,,Đau sau phẫu thuật,Đau sau chấn thương,Đau sau bỏng,"Đau lưng, cổ",D
+Đau cấp tính gồm (ngoại trừ),choice,,Đau sau phẫu thuật,Đau sau chấn thương,Đau sau bỏng,Đau cơ,D
+Đau cấp tính gồm (ngoại trừ),choice,,Đau sau phẫu thuật,Đau sau chấn thương,Đau sau bỏng,Đau sẹo,D
+Đau cấp tính gồm (ngoại trừ),choice,,Đau sau phẫu thuật,Đau sau chấn thương,Đau sau bỏng,Đau khung chậu mạn tính,D
+Đau cấp tính gồm,choice,,Đau sau phẫu thuật,"Đau lưng, cổ",Đau cơ,Đau sẹo,A
+Đau cấp tính gồm,choice,,Đau sau chấn thương,"Đau lưng, cổ",Đau cơ,Đau sẹo,A
+Đau cấp tính gồm,choice,,Đau sau bỏng,"Đau lưng, cổ",Đau cơ,Đau sẹo,A
+Đau mãn tính gồm,choice,,Tất cả đều đúng,"Đau lưng, cổ",Đau cơ,Đau sẹo,A
+Đau mãn tính gồm (ngoại trừ),choice,,Tất cả đều sai,"Đau lưng, cổ",Đau cơ,Đau sẹo,A
+Đau mãn tính gồm,choice,,"Đau lưng, cổ",Đau sau phẫu thuật,Đau sau chấn thương,Đau sau bỏng,A
+Đau mãn tính gồm,choice,,Đau cơ,Đau sau phẫu thuật,Đau sau chấn thương,Đau sau bỏng,A
+Đau mãn tính gồm,choice,,Đau sẹo,Đau sau phẫu thuật,Đau sau chấn thương,Đau sau bỏng,A
+Đau mãn tính gồm,choice,,Đau khung chậu mạn tính,Đau sau phẫu thuật,Đau sau chấn thương,Đau sau bỏng,A
+Loét dạ dày – tá tràng là gì?,choice,,Là một vết loét trên niêm mạc dạ dày hay tá tràng của đường tiêu hóa,"Sự phóng lực thỉnh thoảng, bất thình lình, quá mức, nhanh chóng của tế bào chất xám","Là thuốc có tác dụng gây sự hưng phấn, hồi phục lại các chức năng đã suy giảm do hệ TKTW bị ức chế",Là một nhóm các bệnh liên quan đến phân chia tế bào một cách vô tổ chức,A
+Triệu chứng của Loét dạ dày – tá tràng,choice,,"đau âm ỉ, nóng rát trong dạ dày.","Ít gặp: đầy hơi, ợ","Chán ăn, nôn, giảm cân",Tất cả đều đúng,D
+Triệu chứng của Loét dạ dày – tá tràng (ngoại trừ),choice,,"đau âm ỉ, nóng rát trong dạ dày.","Ít gặp: đầy hơi, ợ","Chán ăn, nôn, giảm cân",Tất cả đều sai,D
+Triệu chứng của Loét dạ dày – tá tràng (ngoại trừ),choice,,"đau âm ỉ, nóng rát trong dạ dày.","Ít gặp: đầy hơi, ợ","Chán ăn, nôn, giảm cân",ức chế tiền synap,D
+Triệu chứng của Loét dạ dày – tá tràng (ngoại trừ),choice,,"đau âm ỉ, nóng rát trong dạ dày.","Ít gặp: đầy hơi, ợ","Chán ăn, nôn, giảm cân",Ức chế trung tâm hô hấp,D
+Triệu chứng của Loét dạ dày – tá tràng (ngoại trừ),choice,,"đau âm ỉ, nóng rát trong dạ dày.","Ít gặp: đầy hơi, ợ","Chán ăn, nôn, giảm cân","Táo bón, gây nôn, buồn nôn",D
+Nguyên nhân của Loét dạ dày – tá tràng,choice,,Mất cân bằng giữa yếu tố bảo vệ và yếu tố gây loét,Các cơn co thắt có ảnh hưởng trên 2 quá trình: hưng phấn và ức chế hệ thần kinh,"Cảm giác: dị cảm, tê rần tại một vùng cơ thể hay các ảo giác giác quan",quá trình phân chia và phát triển mất kiểm soát,A
+Định nghĩa nôn:,choice,,là hành động mà các chất trong dạ dày ào ạt tuôn khỏi miệng ra ngoài,Là một vết loét trên niêm mạc dạ dày hay tá tràng của đường tiêu hóa,"Sự phóng lực thỉnh thoảng, bất thình lình, quá mức, nhanh chóng của tế bào chất xám","Là thuốc có tác dụng gây sự hưng phấn, hồi phục lại các chức năng đã suy giảm do hệ TKTW bị ức chế",A
+Mật là:,choice,,"chất lỏng có tính kiềm nhẹ, chứa cholesterol, acid mật, sắc tố, muối mật.",là hành động mà các chất trong dạ dày ào ạt tuôn khỏi miệng ra ngoài,Là một vết loét trên niêm mạc dạ dày hay tá tràng của đường tiêu hóa,"Sự phóng lực thỉnh thoảng, bất thình lình, quá mức, nhanh chóng của tế bào chất xám",A
+Muối mật là:,choice,,"chất diện hoạt, nhũ hóa các chất béo trong thức ăn để giúp cho sự tiêu hóa chúng.","chất lỏng có tính kiềm nhẹ, chứa cholesterol, acid mật, sắc tố, muối mật.",là hành động mà các chất trong dạ dày ào ạt tuôn khỏi miệng ra ngoài,Là một vết loét trên niêm mạc dạ dày hay tá tràng của đường tiêu hóa,A
+Tiêu chảy là:,choice,,sự bài tiết phân quá nhiều (người lớn trung bình 300g/ngày),thể chất phân lỏng (hơn 80% là nước),đi nhiều lần (hơn 3 lần/ngày).,Tất cả đều đúng,D
+Tiêu chảy là: (ngoại trừ),choice,,sự bài tiết phân quá nhiều (người lớn trung bình 300g/ngày),thể chất phân lỏng (hơn 80% là nước),đi nhiều lần (hơn 3 lần/ngày).,Tất cả đều sai,D
+Thuốc trị táo bón là:,choice,,Là triệu chứng thường khó xác định do số lần đi đại tiện thay đổi từ 3 lần/ngày đến 3 lần/tuần,"chất lỏng có tính kiềm nhẹ, chứa cholesterol, acid mật, sắc tố, muối mật.",là hành động mà các chất trong dạ dày ào ạt tuôn khỏi miệng ra ngoài,Là một vết loét trên niêm mạc dạ dày hay tá tràng của đường tiêu hóa,A
+Thuốc trị táo bón là:,choice,,Là triệu chứng thường khó xác định do số lần đi đại tiện thay đổi từ 3 lần/ngày đến 3 lần/tuần,Số lần đại tiện ít hơn 3 lần/tuần,"Không phải là bệnh mà là triệu chứng, có thể là hậu quả của nhiều bệnh",Tất cả đều đúng,D
+Thuốc trị táo bón là: (ngoại trừ),choice,,Là triệu chứng thường khó xác định do số lần đi đại tiện thay đổi từ 3 lần/ngày đến 3 lần/tuần,Số lần đại tiện ít hơn 3 lần/tuần,"Không phải là bệnh mà là triệu chứng, có thể là hậu quả của nhiều bệnh",Tất cả đều sai,D
+Bẩm sinh - Táo bón ở trẻ em thường do,choice,,Thần kinh,Chuyển hoá,Bất thường về giải phẫu,Tất cả đều đúng,D
+Bẩm sinh - Táo bón ở trẻ em thường do (ngoại trừ),choice,,Thần kinh,Chuyển hoá,Bất thường về giải phẫu,lo âu,D
+Tổn thương về thần kinh - Táo bón,choice,,Thần kinh,Chuyển hoá,Bất thường về giải phẫu,lo âu,D
+Tổn thương về thần kinh - Táo bón,choice,,chức năng đổ đầy và tống xuất của trực tràng,Chuyển hoá,Bất thường về giải phẫu,lo âu,D
+Tổn thương ruột và trực tràng - Táo bón,choice,,chức năng đổ đầy và tống xuất của trực tràng,Chuyển hoá,Bất thường về giải phẫu,lo âu,A
+Tổn thương ruột và trực tràng - Táo bón,choice,,chức năng đổ đầy và tống xuất của trực tràng,Chuyển hoá,Bất thường về giải phẫu,Tất cả đều đúng,A
+Tổn thương ruột và trực tràng - Táo bón,choice,,chức năng đổ đầy và tống xuất của trực tràng,Chuyển hoá,Bất thường về giải phẫu,Tất cả đều sai,A
+Do dùng thuốc - Táo bón,choice,,"Thuốc mê, thuốc kháng acid có nhôm",Chuyển hoá,Bất thường về giải phẫu,Tất cả đều sai,A
+Phụ nữ mang thai - Táo bón,choice,,Bào thai chèn ép ruột già,Chuyển hoá,Bất thường về giải phẫu,Tất cả đều sai,A
+Phụ nữ mang thai - Táo bón,choice,,Bào thai chèn ép ruột già,Chuyển hoá,Bất thường về giải phẫu,Tất cả đều đúng,A
+Tư thế - Táo bón,choice,,Bất động lâu ngày/ít vận động,Chuyển hoá,Bất thường về giải phẫu,Tất cả đều đúng,A
+Tư thế - Táo bón,choice,,Bất động lâu ngày/ít vận động,Chuyển hoá,Bất thường về giải phẫu,Tất cả đều sai,A
+Rối loạn hormon và chuyển hoá - Táo bón,choice,,"Có thai, thiểu năng tuyến giáp, cường Ca huyết",Chuyển hoá,Bất thường về giải phẫu,Tất cả đều sai,A
+Rối loạn hormon và chuyển hoá - Táo bón,choice,,"Có thai, thiểu năng tuyến giáp, cường Ca huyết",Chuyển hoá,Bất thường về giải phẫu,Tất cả đều đúng,A
+Thuốc nhuận-tẩy là,choice,,Thuốc giúp cho việc tạo phân và tống xuất phân dễ dàng,Là triệu chứng thường khó xác định do số lần đi đại tiện thay đổi từ 3 lần/ngày đến 3 lần/tuần,Số lần đại tiện ít hơn 3 lần/tuần,"Không phải là bệnh mà là triệu chứng, có thể là hậu quả của nhiều bệnh",A
